@@ -136,13 +136,4 @@ DASHBOARD PREVIEW (add after you upload screenshots)
 1. Create a folder named "images" in this repository and upload 4 screenshots.
 2. Delete the lines "<!--" and "-->" around this block, and paste the section below above "How to open the dashboard".
 
-## Dashboard preview
 
-| Executive Overview | Product Performance |
-|---|---|
-| ![Executive Overview](images/page1_executive_overview.png) | ![Product Performance](images/page2_product_performance.png) |
-
-| Customer & Segment | Product Details |
-|---|---|
-| ![Customer & Segment](images/page3_customer_segment.png) | ![Product Details](images/page4_product_details.png) |
--->
