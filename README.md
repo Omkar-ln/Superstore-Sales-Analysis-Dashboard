@@ -3,7 +3,19 @@
 An interactive **Power BI dashboard** and **Excel analysis** of the Superstore retail dataset (January 2014 to December 2017). The project shows how sales and profit change over time and across regions, categories, products, customers and states, and points out where the business loses money.
 
 **Tools:** Power BI Desktop, DAX, Excel
-**Dataset:** Superstore sales data, 9,994 order lines, 793 customers, 1,850 products, 49 states
+**Dataset:** Superstore sample retail dataset (publicly available), 9,994 order lines, 793 customers, 1,850 products, 49 states
+
+---
+
+## Dashboard preview
+
+| Executive Overview | Product Performance |
+|---|---|
+| ![Executive Overview](images/page1_executive_overview.png) | ![Product Performance](images/page2_product_performance.png) |
+
+| Customer & Segment | Product Details |
+|---|---|
+| ![Customer & Segment](images/page3_customer_segment.png) | ![Product Details](images/page4_product_details.png) |
 
 ---
 
@@ -14,6 +26,7 @@ An interactive **Power BI dashboard** and **Excel analysis** of the Superstore r
 | [Superstore Sales Dashboard.pbix](Superstore%20Sales%20Dashboard.pbix) | The Power BI dashboard (4 pages) |
 | [Superstore Sales Insights Excel File.xlsx](Superstore%20Sales%20Insights%20Excel%20File.xlsx) | Source data and Excel analysis |
 | [Insights.xlsx](Insights.xlsx) | Insights found during the analysis |
+| `images/` | Dashboard screenshots |
 | README.md | Project overview |
 
 ---
@@ -25,6 +38,17 @@ An interactive **Power BI dashboard** and **Excel analysis** of the Superstore r
 - Which regions, categories, sub-categories and products make or lose money?
 - Who are the biggest customers, and which segment is the largest?
 - Which state and ship mode are used the most?
+
+---
+
+## Approach
+
+1. **Loaded and cleaned** the Superstore data from Excel into Power BI.
+2. **Built a Date table** with DAX `CALENDAR`, marked it as the date table and related it to `Order Date`.
+3. **Wrote DAX measures** for sales, profit, margin, orders, customers, units and year-over-year comparisons.
+4. **Designed four report pages** with a consistent green theme, a navigation menu and slicers for Year, Region and Category.
+5. **Analysed the data** by year, month, quarter, region, category, product, customer, state and ship mode, and recorded the findings.
+6. **Checked the results** against the source data in Excel.
 
 ---
 
@@ -108,13 +132,25 @@ An interactive **Power BI dashboard** and **Excel analysis** of the Superstore r
 | `AVERAGE DISCOUNT` | Average discount per order line |
 | `SALES YOY %`, `PROFIT PY`, `PROFIT MARGIN PY` | Year-over-year comparisons |
 
-A `Dates` table built with DAX `CALENDAR` is marked as the date table and related to `Order Date`.
-
 ```dax
 TOTAL SALES = SUM(Superstore_Dataset[Sales])
 PROFIT MARGIN % = DIVIDE([TOTAL PROFIT], [TOTAL SALES])
 SALES YOY % = DIVIDE([TOTAL SALES] - [SALES PY], [SALES PY])
 ```
+
+---
+
+## Skills demonstrated
+
+Power BI dashboard design, DAX, data modelling (Date table and relationships), data cleaning, Excel analysis, data visualization, business insight writing.
+
+---
+
+## Next steps
+
+- Add a discount analysis chart (margin by discount band).
+- Add report-page tooltips.
+- Add a drill-through page from product to its detail.
 
 ---
 
@@ -130,10 +166,3 @@ SALES YOY % = DIVIDE([TOTAL SALES] - [SALES PY], [SALES PY])
 
 **Omkar Ashok Jelugadekar**
 [GitHub](https://github.com/Omkar-ln) | [LinkedIn](https://www.linkedin.com/in/omkarjelugadekar/)
-
-<!--
-DASHBOARD PREVIEW (add after you upload screenshots)
-1. Create a folder named "images" in this repository and upload 4 screenshots.
-2. Delete the lines "<!--" and "-->" around this block, and paste the section below above "How to open the dashboard".
-
-
