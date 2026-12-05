@@ -11,11 +11,11 @@ An interactive **Power BI dashboard** and **Excel analysis** of the Superstore r
 
 | Executive Overview | Product Performance |
 |---|---|
-| ![Executive Overview](images/page1_executive_overview.png) | ![Product Performance](images/page2_product_performance.png) |
+| ![Executive Overview](/images/page1_executive_overview.png) | ![Product Performance](/images/page2_product_performance.png) |
 
 | Customer & Segment | Product Details |
 |---|---|
-| ![Customer & Segment](images/page3_customer_segment.png) | ![Product Details](images/page4_product_details.png) |
+| ![Customer & Segment](/images/page3_customer_segment.png) | ![Product Details](/images/page4_product_details.png) |
 
 ---
 
